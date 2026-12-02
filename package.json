@@ -202,7 +202,7 @@
     "identity-obj-proxy": "^3.0.0",
     "immer": "^10.1.1",
     "javascript-obfuscator": "^4.0.2",
-    "jotai": "^2.1.0",
+    "jotai": "^3.0.2",
     "jotai-immer": "^0.4.1",
     "jotai-optics": "^0.3.0",
     "js-base64": "^3.7.7",
